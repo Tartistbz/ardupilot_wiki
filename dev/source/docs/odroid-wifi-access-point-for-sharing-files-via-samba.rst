@@ -1,8 +1,15 @@
 .. _odroid-wifi-access-point-for-sharing-files-via-samba:
 
-====================================================
-ODroid Wifi Access Point for sharing files via Samba
-====================================================
+==============================================================
+Archived: ODroid WiFi Access Point for Sharing Files via Samba
+==============================================================
+
+.. warning::
+
+    This page is archived and is no longer maintained. It depends on the
+    legacy ODroid U3 and Ubuntu 14.04 setup described in the associated ODroid
+    guide. For current companion computer options, see the
+    :ref:`Companion Computers <companion-computers>` page.
 
 Overview
 ========

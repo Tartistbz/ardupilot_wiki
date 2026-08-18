@@ -1,8 +1,15 @@
 .. _odroid-via-mavlink:
 
-=====================================
-Communicating with ODroid via MAVLink
-=====================================
+===============================================
+Archived: Communicating with ODroid via MAVLink
+===============================================
+
+.. warning::
+
+    This page is archived and is no longer maintained. It documents legacy
+    ODroid hardware and software, including Ubuntu 14.04 and DroneAPI, and may
+    not work on current systems. For current companion computer options, see
+    the :ref:`Companion Computers <companion-computers>` page.
 
 Overview
 ========
